@@ -29,7 +29,7 @@ jobs:
         run: |
           sudo apt-get install -y ./dist/*.deb
           inkleaf --version
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: packages
           path: dist/
