@@ -147,4 +147,4 @@ To open the quick palette from the pen, set one of its buttons to right click.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to build, test and change Inkleaf. It is [MIT licensed](LICENSE).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to build, test and change Inkleaf. Report security problems [privately](SECURITY.md). Inkleaf is [MIT licensed](LICENSE).
