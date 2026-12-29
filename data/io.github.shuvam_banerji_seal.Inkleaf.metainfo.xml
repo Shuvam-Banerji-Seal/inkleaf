@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.shuvam_banerji_seal.Inkleaf</id>
+  <name>Inkleaf</name>
+  <summary>Write, sketch and make diagrams on PDFs</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.shuvam_banerji_seal"><name>Shuvam Banerji Seal</name></developer>
+  <description>
+    <p>Take notes in PDFs and in notebooks of your own, with a pen and its pressure or with a mouse.</p>
+    <ul>
+      <li>Nine pens, a marker, two erasers and a lasso</li>
+      <li>Diagrams with lines that stay attached to their boxes</li>
+      <li>Paper with your own line spacing, margin and colours, on any page and at any time</li>
+      <li>Rough shapes that become clean ones, symmetry and a grid for sketching</li>
+    </ul>
+    <p>The original PDF stays as it was, your ink stays editable, and other PDF apps show it too.</p>
+  </description>
+  <launchable type="desktop-id">io.github.shuvam_banerji_seal.Inkleaf.desktop</launchable>
+  <provides><binary>inkleaf</binary><mediatype>application/pdf</mediatype></provides>
+  <url type="homepage">https://github.com/Shuvam-Banerji-Seal/inkleaf</url>
+  <url type="bugtracker">https://github.com/Shuvam-Banerji-Seal/inkleaf/issues</url>
+  <url type="vcs-browser">https://github.com/Shuvam-Banerji-Seal/inkleaf</url>
+  <supports><control>pointing</control><control>keyboard</control><control>tablet</control></supports>
+  <screenshots>
+    <screenshot type="default"><caption>Notes and sketches on dotted paper</caption><image>https://raw.githubusercontent.com/Shuvam-Banerji-Seal/inkleaf/main/docs/screenshots/sketch.png</image></screenshot>
+    <screenshot><caption>A flowchart, with arrows that add the next box</caption><image>https://raw.githubusercontent.com/Shuvam-Banerji-Seal/inkleaf/main/docs/screenshots/diagram.png</image></screenshot>
+    <screenshot><caption>Dark paper on an ordinary PDF</caption><image>https://raw.githubusercontent.com/Shuvam-Banerji-Seal/inkleaf/main/docs/screenshots/dark.png</image></screenshot>
+    <screenshot><caption>Setting up paper</caption><image>https://raw.githubusercontent.com/Shuvam-Banerji-Seal/inkleaf/main/docs/screenshots/paper.png</image></screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-29"><url>https://github.com/Shuvam-Banerji-Seal/inkleaf/releases/tag/v0.1.0</url></release>
+  </releases>
+</component>

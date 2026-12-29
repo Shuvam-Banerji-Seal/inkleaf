@@ -1,0 +1,4 @@
+/target
+/dist
+*.pdf
+__pycache__/

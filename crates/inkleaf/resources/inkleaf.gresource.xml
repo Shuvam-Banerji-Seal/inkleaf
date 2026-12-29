@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <!-- GTK looks for icons under the application ID by itself. -->
+  <gresource prefix="/io/github/shuvam_banerji_seal/Inkleaf/icons/scalable/actions">
+    <file preprocess="xml-stripblanks" alias="inkleaf-pan-symbolic.svg">icons/pan.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-pen-symbolic.svg">icons/pen.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-marker-symbolic.svg">icons/marker.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-shape-symbolic.svg">icons/shape.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-add-page-symbolic.svg">icons/add-page.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-select-symbolic.svg">icons/select.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-adjust-symbolic.svg">icons/adjust.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-duplicate-symbolic.svg">icons/duplicate.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-diagram-symbolic.svg">icons/diagram.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-paper-symbolic.svg">icons/paper.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-steady-symbolic.svg">icons/steady.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-eraser-symbolic.svg">icons/eraser.svg</file>
+    <file preprocess="xml-stripblanks" alias="inkleaf-fit-width-symbolic.svg">icons/fit-width.svg</file>
+  </gresource>
+</gresources>

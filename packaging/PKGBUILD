@@ -1,0 +1,27 @@
+# Maintainer: Shuvam Banerji Seal
+pkgname=inkleaf
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Write, sketch and make diagrams on PDFs"
+arch=(x86_64)
+url="https://github.com/Shuvam-Banerji-Seal/inkleaf"
+license=(MIT)
+depends=(cairo gcc-libs glib2 glibc gtk4 libadwaita pango)
+makedepends=(cargo glib2-devel)
+options=(!debug !lto)
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  cd "$pkgname-$pkgver"
+  cargo build --release --locked
+}
+check() {
+  cd "$pkgname-$pkgver"
+  cargo test --release --locked
+}
+package() {
+  cd "$pkgname-$pkgver"
+  packaging/stage.sh "$pkgdir"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

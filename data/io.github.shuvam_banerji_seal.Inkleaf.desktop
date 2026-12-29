@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Inkleaf
+Comment=Write, sketch and make diagrams on PDFs
+Exec=inkleaf %F
+Icon=io.github.shuvam_banerji_seal.Inkleaf
+Terminal=false
+Categories=Office;Viewer;GTK;
+Keywords=pdf;annotate;notes;notebook;pen;stylus;handwriting;diagram;flowchart;
+MimeType=application/pdf;
+StartupNotify=true

@@ -1,0 +1,35 @@
+[workspace]
+resolver = "3"
+members = ["crates/inkleaf-core", "crates/inkleaf-pdf", "crates/inkleaf"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+license = "MIT"
+repository = "https://github.com/Shuvam-Banerji-Seal/inkleaf"
+publish = false
+
+[workspace.dependencies]
+inkleaf-core = { path = "crates/inkleaf-core" }
+inkleaf-pdf = { path = "crates/inkleaf-pdf" }
+adw = { version = "0.9.2", package = "libadwaita", features = ["v1_5"] }
+async-channel = "2.5"
+gtk = { version = "0.11.5", package = "gtk4", features = ["v4_14"] }
+hayro = "0.10.0"
+kurbo = "0.13.2"
+lopdf = "0.48.0"
+pangocairo = "0.22"
+thiserror = "2.0"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+# Drawing a page without optimisation takes seconds, so optimise the
+# dependencies in debug builds too. Our own crates stay quick to rebuild.
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+strip = true
