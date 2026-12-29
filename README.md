@@ -83,6 +83,12 @@ Download a file from the [latest release](https://github.com/Shuvam-Banerji-Seal
 sudo apt install ./inkleaf_*_amd64.deb
 ```
 
+**Arch Linux**
+
+```sh
+sudo pacman -U inkleaf-*-x86_64.pkg.tar.zst
+```
+
 **Other distributions** with GTK 4.14 and libadwaita 1.5 or newer
 
 ```sh
