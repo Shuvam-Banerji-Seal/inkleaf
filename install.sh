@@ -36,5 +36,8 @@ install -Dm644 "$tmp" "$prefix/share/applications/$id.desktop"
 install -Dm644 -t "$prefix/share/icons/hicolor/scalable/apps" "$here/data/$id.svg"
 install -Dm644 -t "$prefix/share/metainfo" "$here/data/$id.metainfo.xml"
 refresh
-if [ "$default" ] && [ "$(xdg-mime query default application/pdf)" != "$default" ]; then xdg-mime default "$default" application/pdf; fi
+if [ "$default" ] && [ "$(xdg-mime query default application/pdf)" != "$default" ]; then
+  mkdir -p "${XDG_CONFIG_HOME:-$HOME/.config}"
+  xdg-mime default "$default" application/pdf
+fi
 echo "Done. Open Inkleaf from your app menu."
